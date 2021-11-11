@@ -43,7 +43,7 @@ Issues -> Labels -> New Label
 
 ### creator
 作成者に聞かないとわからないこと
-→ チームリーダーに相談し、OBを連絡する
+→ Ownerと相談するまたはOB/OGに連絡する
 
 ### bug
 バグ報告をするときに使う。  
