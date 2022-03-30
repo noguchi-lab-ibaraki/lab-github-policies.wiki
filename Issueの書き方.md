@@ -99,3 +99,8 @@ Issueをクローズするコミットメッセージ
 * resolve #12
 * resolves #12
 * resolved #12
+
+Issueの転換
+------------------------------------
+
+現時点では、Issue->Discussion、Discussion->Issue、Project Message -> Issueなどをすることができる
